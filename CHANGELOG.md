@@ -6,6 +6,15 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.0.1] - 2026-11-07
+
+### Fixed
+- Russian: the first screen said «Лёгла до полуночи» and «позвонила бабушке первым»; now «Легла» and «первой» (#1). Two decrees read better: «искреннее признание чужих достоинств» and «пять минут растяжки, проведённых…».
+
+<!-- tg
+Исправлены опечатки: на первом экране теперь «Легла до полуночи» и «позвонила бабушке первой», и поправлены два текста приказов.
+-->
+
 ## [1.0.0] - 2026-10-26
 
 ### Added

@@ -72,7 +72,7 @@ fun Onboarding(w: Words, settings: Settings) {
                 Text(w.t("Кто сказал, что подвиги должны быть большими?", "Who said great deeds have to be big?"), style = T.Title)
                 Gap(8)
                 Text(
-                    w.t("Помыл{|а} сковороду, которая стояла с ночи. Позвонил{|а} бабушке первым. Лёг{|ла} до полуночи. За это полагается знак — эмалевый, с приказом, печатью и фанфарами.",
+                    w.t("Помыл{|а} сковороду, которая стояла с ночи. Позвонил{|а} бабушке перв{ым|ой}. {Лёг|Легла} до полуночи. За это полагается знак — эмалевый, с приказом, печатью и фанфарами.",
                         "Washed the pan left overnight. Called grandma first. Went to bed before midnight. That deserves a badge: enamel, with an order, a stamp and a fanfare."),
                     style = T.Body,
                 )
